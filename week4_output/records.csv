@@ -1,0 +1,5 @@
+student_id,name,track,score
+S01,Amina Rahman,Python Backend,91.5
+S02,Tariq Hasan,Django API,85.0
+S03,Bad Score,Python Backend,not_a_number
+S04,Out Of Range,Django API,120

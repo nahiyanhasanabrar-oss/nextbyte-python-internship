@@ -1,0 +1,11 @@
+=== Week 4 Summary Report ===
+Valid Records: 2
+Errors Handled: 2
+
+Valid Entries:
+- S01 | Amina Rahman | Python Backend | 91.5
+- S02 | Tariq Hasan | Django API | 85.0
+
+Handled Errors:
+- Line 4: Invalid score 'not_a_number'
+- Line 5: Score out of range (0-100): 120.0
