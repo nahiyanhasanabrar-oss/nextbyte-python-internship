@@ -1,0 +1,5 @@
+order_id,category,amount,status
+ORD-101,Backend,1200.00,completed
+ORD-102,Frontend,850.50,completed
+ORD-105,Data,1500.00,cancelled
+ORD-106,Data,640.00,completed

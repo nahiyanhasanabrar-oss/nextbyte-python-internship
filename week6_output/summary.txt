@@ -1,0 +1,12 @@
+=== NextByte Studio - Week 6 Data Summary ===
+Total raw rows read      : 7
+Duplicates removed       : 1
+Invalid rows skipped     : 2
+Cancelled rows excluded  : 1
+Cleaned records saved    : 4
+Completed revenue total  : 2690.50
+
+Revenue by Category (Completed):
+  - Backend: 1200.00
+  - Data: 640.00
+  - Frontend: 850.50
