@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-27",
+    "category": "Food",
+    "amount": 250.0,
+    "note": "Lunch & tea"
+  },
+  {
+    "id": 2,
+    "date": "2026-12-27",
+    "category": "Transport",
+    "amount": 120.0,
+    "note": "Local bus fare"
+  },
+  {
+    "id": 3,
+    "date": "2026-12-27",
+    "category": "Tools",
+    "amount": 800.0,
+    "note": "Domain/hosting note"
+  }
+]
